@@ -12,16 +12,17 @@
 
 //1
 let name='ritika'
-console.log(name)
+console.log('name')
 
 //2
+
 let a=1;
 let b=2;
 let c;
 c=a
 a=b
 b=c
-console.log(a)
+console. log(a)
 console.log(b)
 
 

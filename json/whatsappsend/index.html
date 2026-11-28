@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp UI Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="rightcontainer">
+            <div class="header">
+                <div class="imgText">
+                    <div class="userimg">
+                        <img src="images/img1.jpg" alt="" class="dp">
+                    </div>
+                    <h4>saloni <br><span>online</span></h4>
+                </div>
+                <ul class="nav_icons">
+                    <li><i class="fa fa-phone"></i></li>
+                    <li><i class="fa fa-video"></i></li>
+                </ul>
+            </div>
+
+            <!-- CHAT-BOX -->
+            <div class="chatbox">
+
+                <div class="message my_msg">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br><span>12:15</span></p>
+                </div>
+                <div class="message friend_msg">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br><span>12:15</span></p>
+                </div>
+               
+                <div class="message my_msg">
+                    <p id="datashow"><br><span></span></p>
+                </div>
+                
+            </div>
+            <!-- CHAT INPUT -->
+             <form action="">
+            <div class="chat_input">
+                <i class="fa fa-face-smile"></i>
+                <!-- <ion-icon name="happy-outline"></ion-icon> -->
+                 
+                <input type="text" placeholder="Type a message" id="inpmsg">
+                <i class="fa fa-microphone"></i>
+                <input type="submit" value="send" id="send_msg" onclick="return book()">
+            
+            </div>
+        </form>
+        </div>
+    </div>
+
+<script>
+    
+let fetchData= async()=>{
+
+let url='http://localhost:3000/whatsappsend'
+
+// let res =await fetch(url)
+let res =await fetch(url ,{method:"GET"})
+
+
+let data = await res.json()
+
+console.log(data);
+
+let show = document.getElementById('datashow')
+data.map((e)=>{
+    show.innerHTML+=`
+      <div class="message my_msg">
+                <p>${e.name}<br><span> </span></p>
+            </div>
+
+    `
+})
+
+}
+
+
+fetchData()
+// :- isko body mai dal diya
+
+
+
+//post method 
+let book=()=>{
+let inpname = document.getElementById('inpmsg').value
+
+
+let url = "http://localhost:3000/whatsappsend"
+
+fetch(url,{
+method:"POST",
+headers:{
+"content-type":"application/json"
+},
+body:JSON.stringify(
+{
+    "name":inpname,
+
+}
+)
+})
+return false
+}
+
+</script>
+</body>
+</html>
