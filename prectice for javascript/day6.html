@@ -52,7 +52,7 @@ catch(err){
 
 
 
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html>
 <body>
 
@@ -70,5 +70,36 @@ catch (err) {
 }
 </script>
 
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h2>JavaScript const</h2>
+
+<p>Declaring a constant array does NOT make the elements unchangeable:</p>
+
+<p id="demo"></p>
+
+<script>
+
+    const cars = ["saab" , "volvo" , "BMW"];
+
+    cars[0] = "Toyota";
+
+    cars.push("Audi");
+
+    document.getElementById("demo").innerHTML = cars;
+
+</script>
 </body>
 </html>
