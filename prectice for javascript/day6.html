@@ -238,7 +238,7 @@ document.getElementById("demo").innerHTML = text1;
 
 
 
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html>
 <body>
 
@@ -250,6 +250,29 @@ document.getElementById("demo").innerHTML = text1;
 <script>
 let x = 5;
 document.getElementById("demo").innerHTML = Math.pow(x,2);
+</script>
+
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Assignments</h1>
+<h2>The Spread Operator</h2>
+<h3>The ... Operator</h3>
+
+<p id="demo"></p>
+
+<script>
+let text = "12345";
+let min = Math.min(...text);
+let max = Math.max(...text);
+
+document.getElementById("demo").innerHTML =
+"Minimum is: " + min + "<br>Maximum is: " + max;
 </script>
 
 </body>
