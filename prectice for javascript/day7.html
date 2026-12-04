@@ -1,0 +1,30 @@
+<!-- When to use Conditionals
+Use if to specify a code block to be executed, if a specified condition is true
+Use else to specify a code block to be executed, if the same condition is false
+Use else if to specify a new condition to test, if the first condition is false
+Use switch to specify many alternative code blocks to be executed
+Use (? :) (ternary) as a shorthand for if...else -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript if</h1>
+
+<p>Display "Good day!" if the hour is less than 18:00:</p>
+
+<p id="demo">Good Evening!</p>
+
+<script>
+    if(getHours() <18){
+        document.getElementById("demo").innerHTML =  "good day!";
+    }
+</script>
+    
+</body>
+</html>
