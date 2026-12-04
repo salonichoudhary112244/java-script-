@@ -29,7 +29,7 @@ Use (? :) (ternary) as a shorthand for if...else -->
 </body>
 </html> -->
 
-
+<!-- 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -50,5 +50,35 @@ Use (? :) (ternary) as a shorthand for if...else -->
         }
         document.getElementById("demo").innerHTML = text;
     </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript Nested if</h1>
+
+<p id="demo"></p>
+
+<script>
+    let city="bhopal";
+    let age=18;
+    let text="you can not drive";
+
+    if(city=="bhopal"){
+        if(age>=18){
+            text="you can drive";
+        }
+    }
+    document.getElementById("demo").innerHTML = text;
+    
+</script>
+    
 </body>
 </html>
