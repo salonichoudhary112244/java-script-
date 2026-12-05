@@ -1,0 +1,40 @@
+<!-- 
+Inside the <script> element, complete the following steps:
+Use if, else if and else to set greeting: "Good morning" if hour < 12, "Good day" if hour < 18, else "Good evening"
+Use the ternary operator to set dayType: "weekend" if isWeekend is true, otherwise "workday"
+Display the result in the element with id="demo"
+The page should show: Good day - workday -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Question</h2>
+    <p id="demo"></p>
+
+    <script>
+        let hour = 14;
+        let isWeekend = false;
+        let greeting;
+
+        if(hour < 12 ){
+            greeting = "good morning";
+        }
+        else if(hour < 18){
+            greeting = "good day";
+        }
+        else{
+            greeting = "good evening";
+        }
+
+     let dayType = isWeekend ? "weekend" : "workday";
+        document.getElementById("demo").innerHTML = greeting + " - " + dayType;
+    </script>
+
+</body>
+</html>
