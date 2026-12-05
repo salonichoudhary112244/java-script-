@@ -5,7 +5,7 @@ Use the ternary operator to set dayType: "weekend" if isWeekend is true, otherwi
 Display the result in the element with id="demo"
 The page should show: Good day - workday -->
 
-
+<!-- 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -35,6 +35,52 @@ The page should show: Good day - workday -->
      let dayType = isWeekend ? "weekend" : "workday";
         document.getElementById("demo").innerHTML = greeting + " - " + dayType;
     </script>
+
+</body>
+</html> -->
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Scope</h1>
+<h2>Loop Scope</h2>
+
+<p id="demo"></p>
+
+<script>
+let i = 5;
+
+for (i = 0; i < 10; i++) {
+  // some statements
+}
+
+document.getElementById("demo").innerHTML = i;
+</script>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Loops</h1>
+<h2>The While Loop</h2>
+
+<p id="demo"></p>
+
+<script>
+let text = "";
+
+let i = 0;
+while (i < 10) {
+  text += "The number is " + i + "<br>";
+  i++;
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
 
 </body>
 </html>
