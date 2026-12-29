@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9,6 +9,24 @@
 </head>
 <body>
     <h1>doctor portfolio</h1>
+
+<header>
+  <nav class="navbar">
+    <a href="#about" class="logo">Dr. A. Sharma</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link active">About</a></li>
+      <li><a href="#degrees" class="nav-link">Degrees</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
 
      <div class="main-div">
 
@@ -56,7 +74,99 @@
 
      </div>
     
-
     <script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Doctor Portfolio</h1>
+
+  <header>
+    <nav class="navbar">
+      <a href="#about" class="logo">Dr. A. Sharma</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link active">About</a></li>
+        <li><a href="#degrees" class="nav-link">Degrees</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-div">
+    <section id="about" class="first-block">
+      <h2>First Image</h2>
+      <img src="download.jpg" alt="Doctor profile">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </section>
+
+    <section id="degrees" class="second-block">
+      <h2>Second Image</h2>
+      <img src="download (1).jpg" alt="Medical degree">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </section>
+
+    <section id="experience" class="third-block">
+      <h2>Third Image</h2>
+      <img src="download (2).jpg" alt="Clinical experience">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </section>
+
+    <div class="fourth-block">
+      <h2>Fourth Image</h2>
+      <img src="download (3).jpg" alt="Clinic highlight">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+
+    <div class="five-block">
+      <h2>Fifth Image</h2>
+      <img src="download (4).jpg" alt="Workshop">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+
+    <section id="contact" class="sixth-block">
+      <h2>Sixth Image</h2>
+      <img src="download (5).jpg" alt="Contact info">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </section>
+
+    <div class="seventh-block">
+      <h2>Seventh Image</h2>
+      <img src="images.jpg" alt="Publication">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+  </main>
+
+
+  <script src="script.js" defer></script>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+  <img id="lightboxImg" src="" alt="">
+  <p id="lightboxCaption"></p>
+</div>
+
 </body>
 </html>
