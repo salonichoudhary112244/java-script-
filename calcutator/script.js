@@ -1,13 +1,10 @@
 function advalue(value) {
-
     document.getElementById('display').value += value;
-
 }
 
 function clearDisplay(){
     document.getElementById('display').value = " ";
 }
-
 function calculate() {
     let display = document.getElementById("display");
 
@@ -19,5 +16,4 @@ function calculate() {
         display.value = "Error";
     }
 
- 
 }
