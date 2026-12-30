@@ -1,0 +1,70 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #171727;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.music-player {
+    background: #292941;
+    color: white;
+    width: 320px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.music-player h1{
+    color: rgba(204, 170, 83, 0.493);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+.music-player img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* .music-player p {
+    margin: 10px;
+    color: #aaa;
+} */
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls button {
+    padding: 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#songName{
+    color: rgba(235, 235, 159, 0.863);
+    font-family: 'Courier New', Courier, monospace;
+    font-style: inherit;
+    padding-bottom: 10px;
+}
+#artist{
+    color: rgba(235, 235, 159, 0.863);
+    font-family: 'Courier New', Courier, monospace;
+    font-style: inherit;
+    font-size: larger;
+    font-weight: bold;
+}
