@@ -1,10 +1,20 @@
+#searchSong {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #292929;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+}
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     background: #171727;
     font-family: Arial, sans-serif;
@@ -13,7 +23,6 @@ body {
     align-items: center;
     min-height: 100vh;
 }
-
 .music-player {
     background: #292941;
     color: white;
@@ -22,13 +31,10 @@ body {
     text-align: center;
     border-radius: 15px;
 }
-
 .music-player h1{
     color: rgba(204, 170, 83, 0.493);
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    
 }
-
 .music-player img {
     width: 220px;
     height: 220px;
@@ -36,16 +42,13 @@ body {
     border-radius: 10px;
     margin: 20px 0;
 }
-
 /* .music-player p {
     margin: 10px;
     color: #aaa;
 } */
-
 .controls {
     margin-top: 20px;
 }
-
 .controls button {
     padding: 12px;
     margin: 5px;
@@ -54,7 +57,6 @@ body {
     cursor: pointer;
     font-size: 18px;
 }
-
 #songName{
     color: rgba(235, 235, 159, 0.863);
     font-family: 'Courier New', Courier, monospace;
@@ -67,4 +69,77 @@ body {
     font-style: inherit;
     font-size: larger;
     font-weight: bold;
+}
+
+
+
+/* time limit  */
+.progress-container {
+    width: 100%;
+    margin: 15px 0;
+}
+
+#progress {
+    width: 100%;
+    cursor: pointer;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+/* volume  */
+
+.volume-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#volume {
+    width: 150px;
+    cursor: pointer;
+    accent-color: #ff4081;
+}
+
+
+
+/* playlist */
+.playlist {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.playlist h3 {
+    margin-bottom: 15px;
+}
+
+#playlist {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.song-item {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #333;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.song-item:hover {
+    background: #555;
+}
+
+.song-item.active {
+    background: #ff4081;
 }
